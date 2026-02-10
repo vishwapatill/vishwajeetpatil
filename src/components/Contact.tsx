@@ -169,7 +169,7 @@ const Contact = () => {
 
             <div className="pt-8">
               <a
-  href="https://drive.google.com/file/d/1El7w4Zj3qPiOpFlQpyZP1vzqsYPirUFE/view?usp=sharing"
+  href="https://drive.google.com/file/d/1Gus6yATJRcC25g6JDt2B-v67WEizCvs2/view?usp=sharing"
   target="_blank"
   rel="noopener noreferrer"
 >
